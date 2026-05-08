@@ -1,10 +1,10 @@
 @import "tailwindcss";
 
 @theme {
-  /* Typography */
+
   --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
 
-  /* Brand Colors (Premium Indigo) */
+  /* Brand */
   --color-brand-50: #eef2ff;
   --color-brand-100: #e0e7ff;
   --color-brand-200: #c7d2fe;
@@ -16,22 +16,35 @@
   --color-brand-800: #3730a3;
   --color-brand-900: #312e81;
 
-  /* Semantic Colors */
+  /* Surface */
   --color-surface: #ffffff;
   --color-background: #f8fafc;
   --color-sidebar: #0f172a;
   --color-sidebar-hover: #1e293b;
   --color-border: #e2e8f0;
-  
-  /* Radii for consistent rounding */
+
+  /* Success */
+  --color-success-100: #dcfce7;
+  --color-success-700: #15803d;
+
+  /* Danger */
+  --color-danger-100: #fee2e2;
+  --color-danger-700: #b91c1c;
+
+  /* Warning */
+  --color-warning-100: #fef9c3;
+  --color-warning-700: #a16207;
+
+  /* Radius */
   --radius-btn: 0.5rem;
   --radius-card: 1rem;
 }
 
 @layer base {
+
   body {
     background-color: var(--color-background);
-    color: #1e293b; /* Slate 800 */
+    color: #1e293b;
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
   }

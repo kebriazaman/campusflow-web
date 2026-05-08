@@ -24,7 +24,8 @@ export const LoginPage = () => {
     try {
 
       const response = await loginUser(data);
-      login(response.data);
+      
+      login(response);
 
       const userRole = user?.role
 
